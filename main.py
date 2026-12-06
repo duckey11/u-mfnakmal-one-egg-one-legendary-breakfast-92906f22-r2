@@ -461,9 +461,20 @@ def draw_egg():
     fill_ellipse(cx - 52, cy - 58, 62, 26, IDX["egg_white"], 0.55)
     # ---- yolk: one big perfect dome ----
     yx, yy, yr = 512, 470, 80
-    grad = [IDX["yolk_core"], IDX["yolk_core"], IDX["yolk_bright"],
-            IDX["yolk_bright"], IDX["yolk_mid"], IDX["yolk_mid"],
-            IDX["yolk_edge"], IDX["yolk_edge"], IDX["yolk_deep"]]
+    # smooth dome ramp: interpolate between anchor colours so the yolk
+    # has no hard concentric bands
+    anchors = ["yolk_core", "yolk_bright", "yolk_mid", "yolk_edge",
+               "yolk_deep"]
+    ramp = []
+    for s in range(64):
+        t = s / 63.0 * (len(anchors) - 1)
+        i = min(len(anchors) - 2, int(t))
+        f = t - i
+        r1, g1, b1 = RGB[IDX[anchors[i]]]
+        r2, g2, b2 = RGB[IDX[anchors[i + 1]]]
+        ramp.append(nearest(round(r1 + (r2 - r1) * f),
+                            round(g1 + (g2 - g1) * f),
+                            round(b1 + (b2 - b1) * f)))
     for y in range(yy - yr, yy + yr + 1):
         for x in range(yx - yr, yx + yr + 1):
             dx, dy = x - yx, y - yy
@@ -471,7 +482,7 @@ def draw_egg():
             if d <= 1.0:
                 # dome light: top brighter
                 dd = max(0.0, min(1.0, d - 0.12 * (-dy / yr)))
-                _rows[y][x] = grad[min(8, int(dd * 9))]
+                _rows[y][x] = ramp[min(63, int(dd * 64))]
     # thin deep rim at the yolk base
     for k in range(120):
         a = k * 6.283 / 120
