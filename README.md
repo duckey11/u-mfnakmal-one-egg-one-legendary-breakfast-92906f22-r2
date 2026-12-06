@@ -1,8 +1,10 @@
 # One Egg, One Legendary Breakfast — Round 2: THE NEST
 
-[![bounty](https://img.shields.io/badge/bounty-make.fun-orange)](https://make.fun/c/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
-[![python](https://img.shields.io/badge/python-3-stdlib-blue)](https://www.python.org/)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · u-mfnakmal-one-egg-one-legendary-breakfast-92906f22](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
+[![rank](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/duckey11/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22-r2/rank.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
+[![reward](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/duckey11/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22-r2/reward.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
+
+Entry for the [make.fun](https://make.fun) bounty [One Egg, One Legendary Breakfast](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22) (referral code `4thwrkqf`).
 
 ## Concept
 
